@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senja Kickoff — five-a-side at dusk</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1226;
+    min-height: 100%;
+    font-family: sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+  }
+  p {
+    color: #c9d1e3;
+    font-size: 14px;
+    margin: 0;
+    text-align: center;
+  }
+  p b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<p><b>Senja Kickoff</b> — WASD / arrows to move · hold Shift to sprint · click to pass · Space or right-click to shoot · R restart · P pause</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
